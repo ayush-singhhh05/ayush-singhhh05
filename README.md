@@ -48,7 +48,7 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 
 ## Hall of Fame — achievements & certifications
 
-<img src="assets/hall-of-fame.svg" width="100%" alt="Achievement highlights: top 3 percent in AI coding trial, two Kabaddi wins and two sports runner-up awards" />
+<img src="assets/hall-of-fame-clean.svg" width="100%" alt="Achievement highlights: top 3 percent in AI coding trial, two Kabaddi wins and two sports runner-up awards" />
 
 ### Academic & technical
 
