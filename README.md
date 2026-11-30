@@ -5,6 +5,12 @@
 <a href="https://github.com/ayush-singhhh05?tab=repositories"><img src="https://img.shields.io/badge/VIEW_PROJECTS-202638?style=for-the-badge&logo=github&logoColor=white" alt="View projects" /></a>
 </div>
 
+## Liftoff
+
+<img src="assets/launch-film.gif" width="100%" alt="Real Falcon 9 launch footage, NASA IMAP mission, 24 September 2025" />
+
+<sub>Actual launch footage by <a href="https://commons.wikimedia.org/wiki/File:IMAP_Liftoff_-_SpaceX_Launch_Angle_1_(KSC-20250924-MH-SPX01-0001-SpaceX_IMAP_Launch_Angle_1-M16779).webm">NASA Kennedy Space Center</a> · Public domain (U.S.) · Edited into a looping GIF.</sub>
+
 ## About me
 
 I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, exploring web development, programming and practical AI applications. I enjoy learning by building real projects. Outside coding, I've participated in school, district and state-level Kabaddi tournaments.
