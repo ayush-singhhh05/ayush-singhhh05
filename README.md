@@ -48,7 +48,7 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 
 ## Hall of Fame — achievements & certifications
 
-<img src="assets/hall-of-fame-clean.svg" width="100%" alt="Achievement highlights: top 3 percent in AI coding trial, two Kabaddi wins and two sports runner-up awards" />
+<img src="assets/hall-of-fame-state.svg" width="100%" alt="Achievement highlights: top 3 percent in AI coding trial, two Kabaddi wins and two sports runner-up awards" />
 
 ### Academic & technical
 
@@ -61,14 +61,14 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 
 ### Sports
 
-Adwaita Mission High School — Annual Sports Meet
+**State-level Kabaddi tournament participation**
 
-| Sport | Award | Session |
+| Sport | Award | Level / Session |
 | :--- | :--- | :--- |
-| Kabaddi | **Winner** | 2018–19 |
-| Kabaddi | **Winner** | 2022–23 |
-| Basketball | Runner-up | 2022–23 |
-| Volleyball | Runner-up | 2022–23 |
+| Kabaddi | **Winner** | School · 2018–19 |
+| Kabaddi | **Winner** | School · 2022–23 |
+| Basketball | Runner-up | School · 2022–23 |
+| Volleyball | Runner-up | School · 2022–23 |
 
 ## Beyond the keyboard
 
