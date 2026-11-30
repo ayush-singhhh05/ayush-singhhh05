@@ -58,6 +58,10 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 
 <img src="assets/contribution-city.svg" width="100%" alt="Isometric contribution city generated from my real GitHub activity" />
 
+## Developer activity signal
+
+<img src="assets/activity-signal.svg" width="100%" alt="Animated weekly GitHub contribution chart" />
+
 ## Contribution hunter — snake mode
 
 <div align="center">
@@ -67,6 +71,10 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 <img src="assets/snake.svg" alt="Animated snake eating my GitHub contributions" width="100%" />
 </picture>
 </div>
+
+## Pac-Man — contribution chase
+
+<img src="assets/pacman.svg" width="100%" alt="Animated Pac-Man chasing pellets on my actual contribution calendar" />
 
 ## Code runner — arcade mode
 
