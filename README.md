@@ -5,19 +5,6 @@
 <a href="https://github.com/ayush-singhhh05?tab=repositories"><img src="https://img.shields.io/badge/VIEW_PROJECTS-202638?style=for-the-badge&logo=github&logoColor=white" alt="View projects" /></a>
 </div>
 
-<!-- cinematic-gallery:start -->
-## Cinematic showcase
-
-<div align="center">
-<table>
-<tr><td align="center" width="50%"><strong>BLACK PANTHER / Silent approach</strong><br><img src="assets/cinematic/black-panther.gif" width="100%" alt="Animated black panther in a moonlit forest" /></td><td align="center" width="50%"><strong>FORMULA 1 / Night race</strong><br><img src="assets/cinematic/formula-1.gif" width="100%" alt="Animated Formula 1 car racing on a wet circuit" /></td></tr>
-<tr><td align="center"><strong>MUSTANG / Midnight drive</strong><br><img src="assets/cinematic/mustang.gif" width="100%" alt="Animated black Mustang on a mountain road" /></td><td align="center"><strong>SAMURAI / The way of focus</strong><br><img src="assets/cinematic/samurai.gif" width="100%" alt="Animated samurai with drifting cherry blossom petals" /></td></tr>
-<tr><td colspan="2" align="center"><strong>DRAGON / Awakening</strong><br><img src="assets/cinematic/dragon.gif" width="55%" alt="Animated dragon awakening at sunset" /></td></tr>
-</table>
-</div>
-
-<!-- cinematic-gallery:end -->
-
 ## About me
 
 I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, exploring web development, programming and practical AI applications. I enjoy learning by building real projects. Outside coding, I've participated in school, district and state-level Kabaddi tournaments.
