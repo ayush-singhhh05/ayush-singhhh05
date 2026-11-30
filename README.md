@@ -63,7 +63,7 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 
 | Sport | Achievement | Competition |
 | :--- | :--- | :--- |
-| Kabaddi | **2× Winner** | **State Tournament** (self-reported) |
+| Kabaddi | **2× Winner** | **State Tournament** |
 
 <details>
 <summary>Additional certificate-backed sports awards</summary>
