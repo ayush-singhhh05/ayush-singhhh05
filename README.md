@@ -5,10 +5,6 @@
 <a href="https://github.com/ayush-singhhh05?tab=repositories"><img src="https://img.shields.io/badge/VIEW_PROJECTS-202638?style=for-the-badge&logo=github&logoColor=white" alt="View projects" /></a>
 </div>
 
-## NEXUS — the developer dimension
-
-<img src="assets/nexus-portal.svg" width="100%" alt="Animated sci-fi energy portal with a rotating vortex, perspective tunnel and moving light trails" />
-
 ## About me
 
 I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, exploring web development, programming and practical AI applications. I enjoy learning by building real projects. Outside coding, I've participated in school, district and state-level Kabaddi tournaments.
