@@ -9,6 +9,14 @@
 
 I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, exploring web development, programming and practical AI applications. I enjoy learning by building real projects. Outside coding, I've participated in school, district and state-level Kabaddi tournaments.
 
+## Developer workspace
+
+<img src="assets/terminal.svg" width="100%" alt="Animated developer terminal" />
+
+## Currently learning
+
+<img src="assets/learning.svg" width="100%" alt="Current focus: frontend, programming and AI" />
+
 ## GitHub activity
 
 <div align="center">
@@ -36,6 +44,14 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 | [Web Development Lab](https://github.com/ayush-singhhh05/Web-Development-Lab) | 13 hands-on web development practicals. |
 | [DERECXON AI System](https://github.com/ayush-singhhh05/derecxon-ai-system) | Exploring practical AI applications. |
 
+## Beyond the keyboard
+
+| Area | Experience |
+| :--- | :--- |
+| Athletics | Kabaddi participation at school, inter-school, district and state tournaments |
+| Education | Computer Science — Artificial Intelligence & Machine Learning |
+| Interests | Creative web experiences, AI tools and practical problem solving |
+
 ## Contribution snake
 
 <div align="center">
@@ -47,5 +63,7 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 </div>
 
 <div align="center">
+<a href="https://github.com/ayush-singhhh05?tab=repositories"><img src="https://img.shields.io/badge/LET%27S_COLLABORATE-29243e?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories and collaborate" /></a>
+
 <sub>Progress over perfection. Build something better every day.</sub>
 </div>
