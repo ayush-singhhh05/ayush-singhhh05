@@ -16,6 +16,12 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
       - name: Fetch public-domain NASA footage
         run: |
           curl --fail --location --retry 2 --max-time 90 -A 'GitHub profile media renderer (ayush-singhhh05)' 'https://upload.wikimedia.org/wikipedia/commons/7/72/IMAP_Liftoff_-_SpaceX_Launch_Angle_1_%28KSC-20250924-MH-SPX01-0001-SpaceX_IMAP_Launch_Angle_1-M16779%29.webm' -o /tmp/launch.webm
