@@ -118,3 +118,60 @@ for i,n in enumerate(counts):
 b.append('<rect x="30" y="48" width="2" height="139" fill="#bba3ff" opacity=".85"><animate attributeName="x" values="30;870;30" dur="9s" repeatCount="indefinite"/></rect>')
 b.append(f'<text x="25" y="217" font-family="Arial,sans-serif" font-size="13" fill="#b9b6d0">{sum(counts)} contributions in the displayed weeks · Weekly totals, oldest to newest</text><text x="875" y="217" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#b59aff">{today}</text></svg>')
 pathlib.Path("assets/activity-signal.svg").write_text("".join(b),encoding="utf-8")
+
+# Contribution galaxy: a luminous star for each contribution (sampled at high volume).
+import random
+import bisect
+rng=random.Random(528)
+galaxy_days=sorted((d["date"],d["contributionCount"]) for week in weeks for d in week["contributionDays"] if d["contributionCount"]>0)
+galaxy_total=sum(n for _,n in galaxy_days)
+cumulative=[]
+running=0
+for date,n in galaxy_days:
+    running+=n
+    cumulative.append(running)
+shown=min(galaxy_total,600)
+g=['''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+<title id="title">Contribution Universe — Ayush Kumar</title>
+<desc id="desc">An animated galaxy of stars representing real GitHub contributions. Ambient dust is decorative.</desc>
+<defs>
+<radialGradient id="space" cx=".68" cy=".49" r=".75"><stop stop-color="#1b143c"/><stop offset=".5" stop-color="#0c142b"/><stop offset="1" stop-color="#060812"/></radialGradient>
+<radialGradient id="nebula"><stop stop-color="#c995ff" stop-opacity=".38"/><stop offset=".45" stop-color="#7257d8" stop-opacity=".19"/><stop offset="1" stop-color="#302b76" stop-opacity="0"/></radialGradient>
+<radialGradient id="core"><stop stop-color="#fff5d9"/><stop offset=".12" stop-color="#ffd49b"/><stop offset=".4" stop-color="#be80f9" stop-opacity=".65"/><stop offset="1" stop-color="#7950e9" stop-opacity="0"/></radialGradient>
+<radialGradient id="star"><stop stop-color="#fff"/><stop offset=".22" stop-color="#baf8ff"/><stop offset=".48" stop-color="#61dbe8" stop-opacity=".7"/><stop offset="1" stop-color="#61dbe8" stop-opacity="0"/></radialGradient>
+<linearGradient id="panel"><stop stop-color="#080d1a" stop-opacity=".98"/><stop offset=".75" stop-color="#080d1a" stop-opacity=".89"/><stop offset="1" stop-color="#080d1a" stop-opacity="0"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#3b3267"/><stop offset=".5" stop-color="#75d7e8"/><stop offset="1" stop-color="#3b3267"/></linearGradient>
+<clipPath id="galaxyframe"><rect x="2" y="2" width="896" height="426" rx="18"/></clipPath>
+</defs>
+<rect x="1" y="1" width="898" height="428" rx="19" fill="url(#space)" stroke="url(#edge)"/>
+<g clip-path="url(#galaxyframe)">
+''']
+# Ambient background stars and spiral dust are intentionally decorative.
+for i in range(145):
+    x=rng.uniform(7,893); y=rng.uniform(7,423)
+    g.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{rng.uniform(.35,1.1):.2f}" fill="#a2a6ce" opacity="{rng.uniform(.13,.5):.2f}"/>')
+g.append('<g transform="translate(608 214) rotate(-18)"><ellipse rx="325" ry="145" fill="url(#nebula)"/><g transform="scale(1 .53)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="72s" repeatCount="indefinite"/>')
+palette=["#8b78e8","#bca3ff","#5683c8","#db9abf"]
+for arm in range(4):
+    for i in range(180):
+        radius=rng.uniform(23,288)
+        angle=arm*math.pi/2+radius*.014+rng.gauss(0,.17)
+        x=radius*math.cos(angle); y=radius*math.sin(angle)
+        g.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{rng.uniform(.45,1.8):.2f}" fill="{palette[(arm+i)%4]}" opacity="{rng.uniform(.09,.48):.2f}"/>')
+# All bright cyan stars below correspond to real GitHub contributions.
+for i in range(shown):
+    index=min(galaxy_total-1,int((i+.5)*galaxy_total/shown))
+    date,day_count=galaxy_days[bisect.bisect_right(cumulative,index)]
+    radius=48+234*math.sqrt((i+.5)/shown)
+    angle=(i%4)*math.pi/2+radius*.014+rng.uniform(-.12,.12)
+    x=radius*math.cos(angle); y=radius*math.sin(angle)
+    glow=4.2+min(2.8,math.log1p(day_count)*.75)
+    g.append(f'<g transform="translate({x:.2f} {y:.2f})"><title>{date}: contribution star (day total {day_count})</title><circle r="{glow:.2f}" fill="url(#star)"><animate attributeName="opacity" values=".48;1;.48" dur="{3+i%5}s" begin="-{i%6}s" repeatCount="indefinite"/></circle><circle r="1.45" fill="#d5ffff"/></g>')
+g.append('</g></g><ellipse rx="61" ry="33" fill="url(#core)"/><ellipse rx="19" ry="11" fill="#060812" stroke="#ffe3ac" stroke-width="1.4"/><ellipse rx="31" ry="15" fill="none" stroke="#ffc98b" stroke-opacity=".55" stroke-width="1.2"/><ellipse rx="310" ry="162" stroke="#6e7ba5" stroke-opacity=".23" stroke-dasharray="4 10" fill="none"/><g><circle r="3.4" fill="#f2dba7"><animateMotion path="M310 0 A310 162 0 1 1 -310 0 A310 162 0 1 1 310 0" dur="19s" repeatCount="indefinite"/></circle></g></g>')
+# A comet follows a curved orbit outside the disk.
+g.append('<g><path d="M-42 8L0 0" stroke="#82e6fa" stroke-width="2" stroke-linecap="round" opacity=".65"/><circle r="3" fill="#eaffff"/><animateMotion path="M310 365 Q640 450 878 90 Q590 -30 310 365" rotate="auto" dur="12s" repeatCount="indefinite"/></g>')
+g.append('<rect width="410" height="430" fill="url(#panel)"/><g font-family="Arial,sans-serif"><text x="31" y="42" fill="#8fe0e5" font-size="12" letter-spacing="2.5" font-weight="bold">MISSION LOG / REAL GITHUB DATA</text><text x="29" y="95" font-size="38" font-weight="bold" fill="#f4f0ff">CONTRIBUTION</text><text x="29" y="140" font-size="46" font-weight="bold" fill="#b99bff">UNIVERSE</text><path d="M32 162H277" stroke="#65548b"/><text x="32" y="187" font-size="14" fill="#bcbad4">AYUSH KUMAR / DEVELOPER</text>')
+g.append(f'<text x="28" y="257" font-size="63" font-weight="bold" fill="#e6faff">{galaxy_total}</text><text x="32" y="280" font-size="13" letter-spacing="1.5" fill="#8fe0e5">CONTRIBUTIONS / LAST YEAR</text><text x="32" y="319" font-size="15" fill="#e4d9ff">{len(galaxy_days)} active days</text><text x="32" y="341" font-size="12" fill="#bcbad4">{shown} illuminated contribution stars</text>')
+legend="One bright star = one contribution" if shown==galaxy_total else "Bright stars sample the contribution total"
+g.append(f'<circle cx="34" cy="365" r="3" fill="#baf8ff"/><text x="45" y="369" font-size="11" fill="#aab9cd">{legend}</text><text x="32" y="386" font-size="11" fill="#8d91ac">Faint nebula dust is decorative.</text><text x="32" y="409" font-size="10" letter-spacing="1" fill="#8fe0e5">AUTO-REFRESH / {today} UTC</text></g></g></svg>')
+pathlib.Path("assets/contribution-universe.svg").write_text("".join(g),encoding="utf-8")

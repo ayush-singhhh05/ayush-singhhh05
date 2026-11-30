@@ -54,6 +54,10 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 | Education | Computer Science — Artificial Intelligence & Machine Learning |
 | Interests | Creative web experiences, AI tools and practical problem solving |
 
+## Contribution universe — beyond the code
+
+<img src="assets/contribution-universe.svg" width="100%" alt="Animated spiral galaxy generated from my real GitHub contribution history" />
+
 ## Contribution city
 
 <img src="assets/contribution-city.svg" width="100%" alt="Isometric contribution city generated from my real GitHub activity" />
