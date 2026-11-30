@@ -61,14 +61,21 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 
 ### Sports
 
-**State-level Kabaddi tournament — 2× Winner** (self-reported; separate from the school award certificates below).
-
-| Sport | Award | Level / Session |
+| Sport | Achievement | Competition |
 | :--- | :--- | :--- |
-| Kabaddi | **Winner** | School · 2018–19 |
-| Kabaddi | **Winner** | School · 2022–23 |
-| Basketball | Runner-up | School · 2022–23 |
-| Volleyball | Runner-up | School · 2022–23 |
+| Kabaddi | **2× Winner** | **State Tournament** (self-reported) |
+
+<details>
+<summary>Additional certificate-backed sports awards</summary>
+
+| Sport | Award | Session |
+| :--- | :--- | :--- |
+| Kabaddi | **Winner** | 2018–19 |
+| Kabaddi | **Winner** | 2022–23 |
+| Basketball | Runner-up | 2022–23 |
+| Volleyball | Runner-up | 2022–23 |
+
+</details>
 
 ## Beyond the keyboard
 
