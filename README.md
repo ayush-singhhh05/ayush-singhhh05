@@ -46,9 +46,9 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 | [Web Development Lab](https://github.com/ayush-singhhh05/Web-Development-Lab) | 13 hands-on web development practicals. |
 | [DERECXON AI System](https://github.com/ayush-singhhh05/derecxon-ai-system) | Exploring practical AI applications. |
 
-## Achievements & certifications
+## Hall of Fame — achievements & certifications
 
-<img src="assets/achievements.svg" width="100%" alt="Achievement highlights: top 3 percent in AI coding trial, two Kabaddi wins and two sports runner-up awards" />
+<img src="assets/hall-of-fame.svg" width="100%" alt="Achievement highlights: top 3 percent in AI coding trial, two Kabaddi wins and two sports runner-up awards" />
 
 ### Academic & technical
 
