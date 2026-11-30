@@ -5,52 +5,13 @@
 <a href="https://github.com/ayush-singhhh05?tab=repositories"><img src="https://img.shields.io/badge/VIEW_PROJECTS-202638?style=for-the-badge&logo=github&logoColor=white" alt="View projects" /></a>
 </div>
 
-<p align="center"><strong>Computer Science (AI &amp; ML) · Bosscoder School of Technology</strong></p>
-<p align="center">
-<a href="#featured-projects">Selected Work</a> &nbsp;·&nbsp;
-<a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
-<a href="#github-activity">GitHub Activity</a> &nbsp;·&nbsp;
-<a href="#sports">Sports</a>
-</p>
+## NEXUS — the developer dimension
+
+<img src="assets/nexus-portal.svg" width="100%" alt="Animated sci-fi energy portal with a rotating vortex, perspective tunnel and moving light trails" />
 
 ## About me
 
 I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, exploring web development, programming and practical AI applications. I enjoy learning by building real projects. Outside coding, I've participated in school, district and state-level Kabaddi tournaments.
-
-## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ayush-singhhh05.github.io/Web-Development-Lab/assets/astroverse.html"><img src="https://raw.githubusercontent.com/ayush-singhhh05/Web-Development-Lab/main/assets/astroverse.png" width="100%" alt="Actual AstroVerse space exploration project screenshot" /></a>
-<br><strong>01 / AstroVerse</strong><br>
-<sub>INTERACTIVE SPACE EXPLORATION · TEAM PROJECT</sub>
-<p>Explore the Solar System and Milky Way. My contribution focuses on cosmic visual effects.</p>
-<a href="https://ayush-singhhh05.github.io/Web-Development-Lab/assets/astroverse.html"><strong>Interactive demo ↗</strong></a> · <a href="https://github.com/ayush-singhhh05/Personal-Portfolio#featured-projects">Project details</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://ayush-singhhh05.github.io/Web-Development-Lab/P12/"><img src="https://raw.githubusercontent.com/ayush-singhhh05/Web-Development-Lab/main/assets/project-p12.png" width="100%" alt="Actual responsive CSS Grid practical screenshot" /></a>
-<br><strong>02 / Web Development Lab</strong><br>
-<sub>13 PRACTICALS · FRONTEND DEVELOPMENT</sub>
-<p>Terminal, Git, semantic HTML, CSS, Flexbox and responsive Grid layouts.</p>
-<a href="https://github.com/ayush-singhhh05/Web-Development-Lab#practical-list"><strong>Explore practicals ↗</strong></a> · <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/P12/">Browser demo</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<strong>03 / Personal Portfolio</strong><br>
-<sub>RESPONSIVE WEBSITE · HTML, CSS &amp; JAVASCRIPT</sub>
-<p>Silver Smoke theme, light and dark modes, interactive project details and personal achievements.</p>
-<a href="https://ayush-singhhh05.github.io/Web-Development-Lab/"><strong>Live portfolio ↗</strong></a> · <a href="https://github.com/ayush-singhhh05/Personal-Portfolio">Source code</a>
-</td>
-<td width="50%" valign="top">
-<strong>04 / DERECXON</strong><br>
-<sub>AI ATTENDANCE · CONCEPT &amp; PLANNING</sub>
-<p>Proposed AI-assisted student attendance and institute management system. Currently at the documentation stage.</p>
-<a href="https://github.com/ayush-singhhh05/derecxon-ai-system"><strong>Explore concept ↗</strong></a>
-</td>
-</tr>
-</table>
 
 ## Developer workspace
 
@@ -80,6 +41,14 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 </div>
 
 <img src="assets/tech-orbit.svg" width="100%" alt="Animated orbit of programming technologies and developer tools" />
+
+## Featured projects
+
+| Project | What I'm building |
+| :--- | :--- |
+| [Personal Portfolio](https://github.com/ayush-singhhh05/Personal-Portfolio) | Responsive personal website with cinematic styling and project showcases. |
+| [Web Development Lab](https://github.com/ayush-singhhh05/Web-Development-Lab) | 13 hands-on web development practicals. |
+| [DERECXON AI System](https://github.com/ayush-singhhh05/derecxon-ai-system) | Exploring practical AI applications. |
 
 ## Hall of Fame — achievements & certifications
 
