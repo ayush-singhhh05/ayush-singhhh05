@@ -46,6 +46,30 @@ I'm a Computer Science (AI & ML) student at Bosscoder School of Technology, expl
 | [Web Development Lab](https://github.com/ayush-singhhh05/Web-Development-Lab) | 13 hands-on web development practicals. |
 | [DERECXON AI System](https://github.com/ayush-singhhh05/derecxon-ai-system) | Exploring practical AI applications. |
 
+## Achievements & certifications
+
+<img src="assets/achievements.svg" width="100%" alt="Achievement highlights: top 3 percent in AI coding trial, two Kabaddi wins and two sports runner-up awards" />
+
+### Academic & technical
+
+| Achievement | Issuer | Recognition |
+| :--- | :--- | :--- |
+| Artificial Intelligence Coding Trial | Camp K12 | **Top 3%** of students who successfully completed the 60-minute trial |
+| Forensic Investigation Quiz | International Forensic Sciences, Pune | Participation — 17 August 2020 |
+| Coding Workshop | Vedantu Super Kids | Participation; demonstrated fundamental coding understanding — 11 August 2020 |
+| Bharatiya Sanskriti Gyan Pariksha | Gayatri Teerth, Shantikunj, Haridwar | Best category (Shreshtha) — 2018–19 |
+
+### Sports
+
+Adwaita Mission High School — Annual Sports Meet
+
+| Sport | Award | Session |
+| :--- | :--- | :--- |
+| Kabaddi | **Winner** | 2018–19 |
+| Kabaddi | **Winner** | 2022–23 |
+| Basketball | Runner-up | 2022–23 |
+| Volleyball | Runner-up | 2022–23 |
+
 ## Beyond the keyboard
 
 | Area | Experience |
