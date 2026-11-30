@@ -45,3 +45,23 @@ if not top: label(467,238,"No reported language data yet",13)
 label(25,327,"GitHub-reported data | "+today+" UTC | Language indexing may lag",11)
 a.append("</svg>")
 pathlib.Path("assets/stats.svg").write_text("".join(a),encoding="utf-8")
+
+# Isometric contribution city, built from the real GitHub calendar.
+import math
+weeks=cal["weeks"]
+city=['<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320"><defs><linearGradient id="citybg" x2="1" y2="1"><stop stop-color="#0c1222"/><stop offset="1" stop-color="#21172f"/></linearGradient></defs><rect x="1" y="1" width="898" height="318" rx="16" fill="url(#citybg)" stroke="#383550"/><text x="25" y="35" fill="#b59aff" font-family="Arial,sans-serif" font-size="14" font-weight="bold" letter-spacing="2">CONTRIBUTION CITY / LAST YEAR</text>']
+peak=max((d["contributionCount"] for w in weeks for d in w["contributionDays"]),default=1) or 1
+base_x,base_y=90,204
+for wi,w in enumerate(weeks):
+    for d in w["contributionDays"]:
+        day=(dt.date.fromisoformat(d["date"]).weekday()+1)%7
+        x=base_x+wi*13+day*5
+        y=base_y-wi*1.4+day*10
+        n=d["contributionCount"]
+        height=3+int(63*math.sqrt(n/peak)) if n else 0
+        top=y-height
+        colors=("#28344c","#22283b","#192234") if not n else ("#82e5d2","#398f99","#28516d")
+        city.append(f'<g><title>{d["date"]}: {n} contributions</title><path d="M{x} {top}l5 -3 9 3 -5 3Z" fill="{colors[0]}"/><path d="M{x} {top}l9 3v{height}l-9 -3Z" fill="{colors[1]}"/><path d="M{x+9} {top+3}l5 -3v{height}l-5 3Z" fill="{colors[2]}"/></g>')
+city.append('<path d="M76 263L825 182" stroke="#7464ab" stroke-opacity=".4"/><circle cx="76" cy="263" r="4" fill="#ad91ff"><animateMotion path="M0 0L749 -81" dur="7s" repeatCount="indefinite"/></circle>')
+city.append(f'<text x="25" y="291" font-family="Arial,sans-serif" font-size="13" fill="#b9b6d0">{cal["totalContributions"]} contributions · Each block = one day · Taller blocks = more activity</text><text x="875" y="291" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#6ce8d3">LIVE DATA / {today}</text></svg>')
+pathlib.Path("assets/contribution-city.svg").write_text("".join(city),encoding="utf-8")
