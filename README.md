@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/header.svg" width="100%" alt="Ayush Kumar — Build. Learn. Repeat." />
+<img src="assets/cinematic-flyby.svg" width="100%" alt="Beyond Limits — animated Himalayan flyby, Ayush Kumar" />
 
 <a href="https://ayush-singhhh05.github.io/Web-Development-Lab/"><img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore my portfolio" /></a>
 <a href="https://github.com/ayush-singhhh05?tab=repositories"><img src="https://img.shields.io/badge/VIEW_PROJECTS-202638?style=for-the-badge&logo=github&logoColor=white" alt="View projects" /></a>
